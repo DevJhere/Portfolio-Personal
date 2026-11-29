@@ -9,7 +9,6 @@ export default function Statement() {
         <p className="statement__text rv">
           Soy junior y no lo escondo: es mi ventaja. Aprendo rápido, pregunto sin miedo y trato cada
           proyecto como si fuera a mantenerlo durante años. Uso la IA como una nueva herramienta para desarrollar y obtener buenos resultados.
-          automático.
         </p>
       </div>
     </section>

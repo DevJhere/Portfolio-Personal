@@ -111,8 +111,8 @@ export const traits = ['Curioso', 'Constante', 'Buen compañero', 'Detallista']
 
 // icon: gamepad | music | cook | book (ver components/Icons.jsx)
 export const hobbies = [
-  { icon: 'gamepad', title: 'Videojuegos', text: 'Es mi momento de relajación. Adentrandome en un mundo dónde puedo ser una parte de mí.', color: '#a5a6ff', bg: 'rgba(99,102,241,.16)' },
-  { icon: 'music', title: 'Música', text: 'Siempre con auriculares mientras programo. Numerosas playlist interminables pasan por mis oidos.', color: '#f9a8d4', bg: 'rgba(236,72,153,.14)' },
+  { icon: 'gamepad', title: 'Videojuegos', text: 'Es mi momento de relajación. Adentrándome en un mundo donde puedo ser una parte de mí.', color: '#a5a6ff', bg: 'rgba(99,102,241,.16)' },
+  { icon: 'music', title: 'Música', text: 'Siempre con auriculares mientras programo. Numerosas playlist interminables pasan por mis oídos.', color: '#f9a8d4', bg: 'rgba(236,72,153,.14)' },
   { icon: 'cook', title: 'Cocina', text: 'La buena comida no podría faltar en mi día a día. Me gusta comer siempre diferente.', color: '#5eead4', bg: 'rgba(45,212,191,.14)' },
   { icon: 'family', title: 'Familia', text: 'Padre de familia y marido, siempre hay que sacar tiempo de donde no hay para ser felices.', color: '#fcd34d', bg: 'rgba(251,191,36,.12)' },
 ]

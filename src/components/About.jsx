@@ -11,7 +11,7 @@ export default function About() {
             Detrás del código hay <span className="grad">una persona curiosa.</span>
           </h2>
           <p className="lead">
-            Llegué a la programación desmontando cosas para ver cómo funcionaban, y núnca he dejado de
+            Llegué a la programación desmontando cosas para ver cómo funcionaban, y nunca he dejado de
             hacerlo. Me gusta entender el porqué antes que el cómo, trabajar en equipo y dejar las cosas
             un poco mejor de lo que las encontré.
           </p>
